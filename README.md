@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:0F766E,100:22D3EE&height=220&section=header&text=Ahmed%20Ashraf&fontSize=54&fontColor=F8FAFC&fontAlignY=36&desc=Software%20Engineering%20%7C%20AI%20Training%20%26%20Evaluation%20%7C%20Data%20Analytics&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Ahmed Ashraf profile banner" />
+<img src="https://raw.githubusercontent.com/0100eng-ahmed/0100eng-ahmed/main/assets/profile-banner.svg" width="100%" alt="Ahmed Ashraf — Software Engineering, AI and Data Analytics" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+practical+software+solutions;Exploring+AI+systems+and+model+quality;Turning+data+into+clear+insights" alt="Typing introduction" />
@@ -135,6 +135,6 @@ I'm interested in software engineering, AI quality and evaluation, and data-driv
 <a href="mailto:0100eng@gmail.com">Email</a> ·
 <a href="https://github.com/0100eng-ahmed">GitHub</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,55:0F766E,100:111827&height=100&section=footer" width="100%" alt="Footer banner" />
+<sub>Building practical solutions. Learning continuously. Improving every day.</sub>
 
 </div>
