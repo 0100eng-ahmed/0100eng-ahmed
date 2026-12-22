@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ahmed Ashraf</title>
+  <desc id="desc">Software Engineering, AI Training and Evaluation, and Data Analytics</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101827"/>
+      <stop offset="55%" stop-color="#115e59"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#e2e8f0" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1400" height="360" rx="26" fill="url(#bg)"/>
+  <rect width="1400" height="360" rx="26" fill="url(#glow)"/>
+  <rect width="1400" height="360" rx="26" fill="url(#grid)"/>
+  <circle cx="1190" cy="80" r="150" fill="none" stroke="#a5f3fc" stroke-opacity=".16" stroke-width="2"/>
+  <circle cx="1190" cy="80" r="105" fill="none" stroke="#a5f3fc" stroke-opacity=".13" stroke-width="2"/>
+  <path d="M0 300 C260 250 430 365 700 300 S1120 240 1400 295 V360 H0Z" fill="#020617" fill-opacity=".22"/>
+  <text x="92" y="154" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="64" font-weight="750" letter-spacing="-1.5">Ahmed Ashraf</text>
+  <text x="96" y="210" fill="#cffafe" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" letter-spacing=".5">SOFTWARE ENGINEERING  /  AI  /  DATA ANALYTICS</text>
+  <rect x="96" y="250" width="74" height="5" rx="2.5" fill="#67e8f9"/>
+  <rect x="180" y="250" width="38" height="5" rx="2.5" fill="#2dd4bf" fill-opacity=".8"/>
+  <rect x="228" y="250" width="20" height="5" rx="2.5" fill="#f8fafc" fill-opacity=".65"/>
+</svg>
