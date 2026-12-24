@@ -33,7 +33,7 @@ I enjoy learning by building, testing, documenting, and continuously improving r
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3 align="center">💊 Pharmacy Management System</h3>
       <p align="center"><a href="https://github.com/0100eng-ahmed/pharmacy-management-showcase"><img src="https://img.shields.io/badge/Project-Showcase-0F766E?style=for-the-badge" alt="Project showcase" /></a></p>
       <p>A pharmacy operations platform with a Windows POS, inventory and expiry workflows, plus an Android owner dashboard for sales and business monitoring.</p>
@@ -47,7 +47,7 @@ I enjoy learning by building, testing, documenting, and continuously improving r
       </p>
       <p align="center"><a href="https://github.com/0100eng-ahmed/pharmacy-management-showcase">Explore project →</a></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3 align="center">🏮 Lantern Keeper</h3>
       <p align="center"><a href="https://github.com/0100eng-ahmed/game"><img src="https://img.shields.io/badge/Game-Development-0F766E?style=for-the-badge" alt="Game development" /></a></p>
       <p>A dark-fantasy game project focused on atmosphere, gameplay, visual polish, and portable Windows builds.</p>
@@ -60,7 +60,9 @@ I enjoy learning by building, testing, documenting, and continuously improving r
       </p>
       <p align="center"><a href="https://github.com/0100eng-ahmed/game">Explore project →</a></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3 align="center">🖼️ Image Processing Studio</h3>
       <p align="center"><a href="https://github.com/0100eng-ahmed/Image-Processing-Studio"><img src="https://img.shields.io/badge/Python-Image%20Processing-0F766E?style=for-the-badge" alt="Image Processing Studio" /></a></p>
       <p>A desktop image-processing workbench featuring spatial and frequency-domain filters, image enhancement, histogram analysis, noise reduction, and segmentation.</p>
@@ -72,6 +74,20 @@ I enjoy learning by building, testing, documenting, and continuously improving r
         <img src="https://img.shields.io/badge/Pillow-8CAAE6?style=flat" />
       </p>
       <p align="center"><a href="https://github.com/0100eng-ahmed/Image-Processing-Studio">Explore project →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📊 Superstore Profitability &amp; Returns</h3>
+      <p align="center"><a href="https://github.com/0100eng-ahmed/superstore-profitability-returns-powerbi"><img src="https://img.shields.io/badge/Power%20BI-Analytics-0F766E?style=for-the-badge" alt="Power BI analytics" /></a></p>
+      <p>A Power BI report on 9,994 US retail order lines, showing where profit is made and lost, what gets returned, and how fast orders ship.</p>
+      <p><strong>Technologies</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=111827" />
+        <img src="https://img.shields.io/badge/DAX-217346?style=flat&logo=microsoft-excel&logoColor=white" />
+        <img src="https://img.shields.io/badge/Power%20Query-107C41?style=flat" />
+        <img src="https://img.shields.io/badge/TMDL-155E75?style=flat" />
+        <img src="https://img.shields.io/badge/HTML%20%26%20CSS-E34F26?style=flat&logo=html5&logoColor=white" />
+      </p>
+      <p align="center"><a href="https://github.com/0100eng-ahmed/superstore-profitability-returns-powerbi">Explore project →</a></p>
     </td>
   </tr>
 </table>
