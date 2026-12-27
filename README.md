@@ -90,6 +90,21 @@ I enjoy learning by building, testing, documenting, and continuously improving r
       <p align="center"><a href="https://github.com/0100eng-ahmed/superstore-profitability-returns-powerbi">Explore project →</a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🤖 AI Job Market Skills</h3>
+      <p align="center"><a href="https://github.com/0100eng-ahmed/ai-job-market-skills-powerbi"><img src="https://img.shields.io/badge/Power%20BI-Analytics-0F766E?style=for-the-badge" alt="Power BI analytics" /></a></p>
+      <p align="center">An analysis of 17,513 job postings across 12 countries, comparing the skills AI roles ask for with those of other roles.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=111827" />
+        <img src="https://img.shields.io/badge/DAX-217346?style=flat&logo=microsoft-excel&logoColor=white" />
+        <img src="https://img.shields.io/badge/Power%20Query-107C41?style=flat" />
+        <img src="https://img.shields.io/badge/TMDL-155E75?style=flat" />
+        <img src="https://img.shields.io/badge/HTML%20%26%20CSS-E34F26?style=flat&logo=html5&logoColor=white" />
+      </p>
+      <p align="center"><a href="https://github.com/0100eng-ahmed/ai-job-market-skills-powerbi">Explore project →</a></p>
+    </td>
+  </tr>
 </table>
 
 ## Technical Skills
