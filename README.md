@@ -77,7 +77,7 @@ I enjoy learning by building, testing, documenting, and continuously improving r
     </td>
     <td width="50%" valign="top">
       <h3 align="center">📊 Superstore Profitability &amp; Returns</h3>
-      <p align="center"><a href="https://github.com/0100eng-ahmed/superstore-profitability-returns-powerbi"><img src="https://img.shields.io/badge/Power%20BI-Analytics-0F766E?style=for-the-badge" alt="Power BI analytics" /></a></p>
+      <p align="center"><a href="https://github.com/0100eng-ahmed/superstore-profitability-dashboard"><img src="https://img.shields.io/badge/Power%20BI-Analytics-0F766E?style=for-the-badge" alt="Power BI analytics" /></a></p>
       <p>A Power BI report on 9,994 US retail order lines, showing where profit is made and lost, what gets returned, and how fast orders ship.</p>
       <p><strong>Technologies</strong></p>
       <p>
@@ -87,13 +87,13 @@ I enjoy learning by building, testing, documenting, and continuously improving r
         <img src="https://img.shields.io/badge/TMDL-155E75?style=flat" />
         <img src="https://img.shields.io/badge/HTML%20%26%20CSS-E34F26?style=flat&logo=html5&logoColor=white" />
       </p>
-      <p align="center"><a href="https://github.com/0100eng-ahmed/superstore-profitability-returns-powerbi">Explore project →</a></p>
+      <p align="center"><a href="https://github.com/0100eng-ahmed/superstore-profitability-dashboard">Explore project →</a></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
       <h3 align="center">🤖 AI Job Market Skills</h3>
-      <p align="center"><a href="https://github.com/0100eng-ahmed/ai-job-market-skills-powerbi"><img src="https://img.shields.io/badge/Power%20BI-Analytics-0F766E?style=for-the-badge" alt="Power BI analytics" /></a></p>
+      <p align="center"><a href="https://github.com/0100eng-ahmed/ai-job-market-skills-dashboard"><img src="https://img.shields.io/badge/Power%20BI-Analytics-0F766E?style=for-the-badge" alt="Power BI analytics" /></a></p>
       <p align="center">An analysis of 17,513 job postings across 12 countries, comparing the skills AI roles ask for with those of other roles.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=111827" />
@@ -102,7 +102,7 @@ I enjoy learning by building, testing, documenting, and continuously improving r
         <img src="https://img.shields.io/badge/TMDL-155E75?style=flat" />
         <img src="https://img.shields.io/badge/HTML%20%26%20CSS-E34F26?style=flat&logo=html5&logoColor=white" />
       </p>
-      <p align="center"><a href="https://github.com/0100eng-ahmed/ai-job-market-skills-powerbi">Explore project →</a></p>
+      <p align="center"><a href="https://github.com/0100eng-ahmed/ai-job-market-skills-dashboard">Explore project →</a></p>
     </td>
   </tr>
 </table>
